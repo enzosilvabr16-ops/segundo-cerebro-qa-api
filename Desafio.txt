@@ -1,0 +1,12 @@
+Objetivo: Montar um caderno de apoio em QA de API REST para responder dúvidas de teste funcional, regressão e carga, separar o que está nas fontes do que não está e gerar guia de estudo só com base no que eu subi.
+
+Fontes selecionadas (confirma e ajusta os URLs/arquivos abertos antes de importar):
+- [F1] MDN Web Docs — HTTP response status codes (https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status) — Confio porque é documentação aberta de referência para semântica de respostas e erros HTTP.
+- [F2] OWASP API Security Project — OWASP API Security Top 10 (https://owasp.org/API-Security/) — Confio porque reúne critérios objetivos de validação de contratos, autenticação e falhas recorrentes em APIs.
+- [F3] Apache JMeter — User's Manual: Building a Web Test Plan / Best Practices (https://jmeter.apache.org/usermanual/index.html) — Confio porque é documentação oficial para estruturar testes de carga e leitura de métricas sem misturar falha funcional com gargalo de infraestrutura.
+
+Critério de lacuna (teste de pegadinha):
+- Confirmar que o caderno sinaliza explicitamente o que não consta nas fontes (ex.: SLA exato de latência p99, regras de autoscaling ou métricas proprietárias de produção).
+
+Filtro rápido de privacidade antes de subir:
+- Zero tokens, chaves, ficheiros .env, payloads reais, e-mails, documentos pessoais, prints de sistemas internos ou dados de clientes.
